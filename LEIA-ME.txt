@@ -1,0 +1,33 @@
+DM AGRO CONSTRUÇÃO | VITRINE DEMONSTRATIVA
+
+Como abrir: extraia todos os arquivos deste ZIP na mesma pasta e abra
+index.html em um navegador atualizado. Não precisa instalar nada. No
+celular, use o app Arquivos para extrair e abra o HTML no navegador, não
+na prévia do ZIP no Drive. Se o celular só oferecer prévia estática,
+abra num computador para testar as interações.
+
+Como testar: busque "cimento" ou "ceramico", selecione um departamento,
+ordene os produtos e clique em Orçar. Abra Meu orçamento para alterar as
+quantidades e experimentar a prévia para WhatsApp. A lista fica salva
+neste navegador quando ele permite armazenamento para arquivos locais.
+
+Este é um site de amostra: não há estoque real, número de telefone,
+checkout ou envio de mensagens. Todos os preços são de exemplo e as
+fotos de produtos e campanha são ilustrações geradas. O único link
+externo da página leva ao portfólio de Richardson Salgado. A referência
+original de identidade está em assets/logo-referencia.jpg; o site usa
+uma versão vetorial adaptada do letreiro.
+
+Referências de navegação e apresentação de catálogo:
+Obramax, nomenclatura de departamentos e materiais básicos:
+https://www.obramax.com.br/materiais-de-construcao/blocos-e-tijolos
+Lowe's, organização por departamentos:
+https://www.lowes.com/c/Departments
+The Home Depot, catálogo de materiais de construção:
+https://www.homedepot.com/b/Building-Materials/N-5yc1vZaqns
+
+Referências de faixa de preço, não são valores da DM:
+https://www.telhanorte.com.br/cimento-todas-as-obras-50kgs-cpii-32r-votoran-1444778/p
+https://www.leroymerlin.com.br/argamassas/tipo-da-argamassa/ACII
+
+Fontes locais: Barlow Condensed e Manrope (SIL Open Font License 1.1).
